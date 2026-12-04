@@ -29,12 +29,12 @@ import {
 const categories: Category[] = [
   {
     id: "3k_fun",
-    name: "3K FUN RUN",
+    name: "3K RUN",
     distance: "3 Kilometers",
     priceINR: 399,
     isFree: false,
     description:
-      "Padukere Ground ➔ Padukare School Ground. Kids & Families welcome.",
+      "Padukere Beach",
     eligibility: "All Ages",
     flagOffTime: "7:00 AM",
   },
@@ -45,7 +45,7 @@ const categories: Category[] = [
     priceINR: 599,
     isFree: false,
     description:
-      "Padukere Ground ➔ Blue Wave. Scenic beach run for fitness enthusiasts.",
+      "Padukere Beach ➔ Scenic beach run for fitness enthusiasts.",
     eligibility: "Age 12+",
     flagOffTime: "6:30 AM",
   },
@@ -55,8 +55,8 @@ const categories: Category[] = [
     distance: "15 Kilometers",
     priceINR: 999,
     isFree: false,
-    description: "Padukere Ground ➔ Kapu Light House. Full coastal challenge.",
-    eligibility: "Age 18+",
+    description: "Padukere Beach ➔ Full coastal challenge.",
+    eligibility: "Age 15+",
     flagOffTime: "5:30 AM",
   },
 ];
