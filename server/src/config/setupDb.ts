@@ -92,7 +92,7 @@ CREATE TABLE IF NOT EXISTS bib_counters (
 INSERT INTO bib_counters (category_id, next_bib) VALUES
   ('3k_fun', 1001),
   ('5k',     2001),
-  ('15k',    4001)
+  ('10k',    3001)
 ON CONFLICT (category_id) DO NOTHING;
 
 -- Indexes for lookups

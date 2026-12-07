@@ -1,73 +1,79 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Camera, Eye, X, Glasses, ArrowRight } from 'lucide-react';
+import React, { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Camera, Eye, X, Glasses, ArrowRight } from "lucide-react";
 
 interface GalleryProps {
   onNavigateToGallery?: () => void;
 }
 
 export const Gallery: React.FC<GalleryProps> = ({ onNavigateToGallery }) => {
-  const [selectedPhoto, setSelectedPhoto] = useState<null | typeof photos[0]>(null);
+  const [selectedPhoto, setSelectedPhoto] = useState<null | (typeof photos)[0]>(
+    null
+  );
 
   const photos = [
     {
       id: 1,
-      title: 'COASTAL SHORELINE MARATHON',
-      alt: 'Documentary action photograph of coastal trail runners conquering the tide line at sunrise.',
-      category: '15K MARATHON',
-      src: '/images/gallery/will-saunders.jpg',
+      title: "COASTAL SHORELINE MARATHON",
+      alt: "Documentary action photograph of coastal trail runners conquering the tide line at sunrise.",
+      category: "10K MARATHON",
+      src: "/images/gallery/will-saunders.jpg",
     },
     {
       id: 2,
-      title: 'UDUPI COASTAL CORRIDOR VISTA',
-      alt: 'Panoramic golden coastline where fresh river estuaries merge with the Arabian Sea in Udupi.',
-      category: 'NATURAL BEAUTY',
-      src: '/images/gallery/ashish-thanthry-Y8G0AHhbr1A-unsplash.jpg',
+      title: "UDUPI COASTAL CORRIDOR VISTA",
+      alt: "Panoramic golden coastline where fresh river estuaries merge with the Arabian Sea in Udupi.",
+      category: "NATURAL BEAUTY",
+      src: "/images/gallery/ashish-thanthry-Y8G0AHhbr1A-unsplash.jpg",
     },
     {
       id: 3,
-      title: 'ATMOSPHERIC SEA RIDGE',
-      alt: 'Early morning sea breeze along the dune sand trail near Padukere Ground.',
-      category: 'COURSE TRAIL',
-      src: '/images/gallery/hemendra-ahuja-tILxrAivG-U-unsplash.jpg',
+      title: "ATMOSPHERIC SEA RIDGE",
+      alt: "Early morning sea breeze along the dune sand trail near Padukere Ground.",
+      category: "COURSE TRAIL",
+      src: "/images/gallery/hemendra-ahuja-tILxrAivG-U-unsplash.jpg",
     },
     {
       id: 4,
-      title: 'PALM-FRINGED ESTUARY PATH',
-      alt: 'Scenic tropical palm tree corridor running alongside Udupi coastline.',
-      category: 'ECO CORRIDOR',
-      src: '/images/gallery/kushal-pradhan-M5NULfQW7no-unsplash.jpg',
+      title: "PALM-FRINGED ESTUARY PATH",
+      alt: "Scenic tropical palm tree corridor running alongside Udupi coastline.",
+      category: "ECO CORRIDOR",
+      src: "/images/gallery/kushal-pradhan-M5NULfQW7no-unsplash.jpg",
     },
     {
       id: 5,
-      title: 'SUNSET SHORELINE SPRINT',
-      alt: 'Vibrant sunset colors reflecting over coastal waters as runners push forward.',
-      category: 'SUNSET MARATHON',
-      src: '/images/gallery/sonaal-bangera-ZRT81xV1Ln0-unsplash.jpg',
+      title: "SUNSET SHORELINE SPRINT",
+      alt: "Vibrant sunset colors reflecting over coastal waters as runners push forward.",
+      category: "SUNSET MARATHON",
+      src: "/images/gallery/sonaal-bangera-ZRT81xV1Ln0-unsplash.jpg",
     },
     {
       id: 6,
-      title: 'COASTAL MOVEMENT IMPACT',
-      alt: 'Official Udupipages Beach Run coastal marathon athletic banner artwork.',
-      category: 'EVENT IMPACT',
-      src: '/images/gallery/coastal-runner-bg.png',
+      title: "COASTAL MOVEMENT IMPACT",
+      alt: "Official Udupipages Beach Run coastal marathon athletic banner artwork.",
+      category: "EVENT IMPACT",
+      src: "/images/gallery/coastal-runner-bg.png",
     },
   ];
 
   return (
-    <section id="gallery" className="py-20 sm:py-28 bg-slate-50 text-[#0A0A0A] border-t border-slate-200">
+    <section
+      id="gallery"
+      className="py-20 sm:py-28 bg-slate-50 text-[#0A0A0A] border-t border-slate-200"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <span className="text-xs font-semibold tracking-widest text-[#00A3FF] uppercase block">
             VISUAL DOCUMENTARY
           </span>
           <h2 className="font-thunder text-4xl sm:text-6xl md:text-7xl font-extrabold text-[#0A0A0A] uppercase">
-            COASTAL RUNNING <span className="text-gradient font-thunder">GALLERY</span>
+            COASTAL RUNNING{" "}
+            <span className="text-gradient font-thunder">GALLERY</span>
           </h2>
           <p className="text-sm sm:text-base text-slate-700 font-normal">
-            Moody, documentary trail-running imagery capturing the raw spirit of Udupi’s coast.
+            Moody, documentary trail-running imagery capturing the raw spirit of
+            Udupi’s coast.
           </p>
         </div>
 
@@ -79,7 +85,7 @@ export const Gallery: React.FC<GalleryProps> = ({ onNavigateToGallery }) => {
               onClick={() => setSelectedPhoto(photo)}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-50px' }}
+              viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="group relative cursor-pointer overflow-hidden bg-slate-900 border border-slate-200 hover:border-[#00A3FF] shadow-sm hover:shadow-md transition-all aspect-[4/3]"
             >
@@ -135,7 +141,6 @@ export const Gallery: React.FC<GalleryProps> = ({ onNavigateToGallery }) => {
             </button>
           </div>
         )}
-
       </div>
 
       {/* Photo Lightbox Popup */}

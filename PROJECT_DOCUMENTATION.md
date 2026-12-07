@@ -24,7 +24,7 @@
 - **Features Implemented**:
   - Kinetic hero section with fallback video support.
   - Interactive event counter & countdown timer.
-  - Category selector (3K Fun Run [Free], 5K Coastal Run, 10K Beach Sprint, 15K Challenge).
+  - Category selector (3K Fun Run [Free], 5K Run, 10K Run).
   - Razorpay Modal Checkout integration for paid categories.
   - Full accessibility compliance and reduced-motion fallbacks.
 

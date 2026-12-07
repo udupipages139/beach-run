@@ -54,7 +54,7 @@ export const blogArticles: BlogPost[] = [
     h1Title:
       "Conquering the Sand: Top Training Tips for the Udupipages Beach Run 2027",
     metaDescription:
-      "Expert-backed training roadmap, biomechanics, foot strengthening, and race tactics for the 3K, 5K, and 15K at Udupipages Beach Run 2027.",
+      "Expert-backed training roadmap, biomechanics, foot strengthening, and race tactics for the 3K, 5K, and 10K at Udupipages Beach Run 2027.",
     category: "TRAINING & PERFORMANCE",
     date: "OCT 20, 2027",
     readTime: "8 MIN READ",
@@ -75,7 +75,7 @@ export const blogArticles: BlogPost[] = [
       "There is a unique, soul-reviving thrill in lacing up your running shoes and stepping onto the soft, golden sands of the Indian coastline. As the early morning sky over Udupi slowly transforms from deep indigo into brilliant shades of liquid gold and warm crimson, the crisp ocean breeze revives your senses. The rhythmic, soothing sound of waves crashing along the shores of Malpe and Padukere sets an inspiring rhythm for an unforgettable athletic experience.",
       "However, ask any experienced marathoner or professional athletic coach, and they will tell you a crucial truth: running on sand is an entirely different ballgame compared to running on hard city asphalt or rubberized running tracks.",
       "Sand absorbs your kinetic energy, shifts unpredictably beneath every foot strike, and demands up to 1.6 times more biomechanical energy from your body. Your calves, ankles, intrinsic foot muscles, stabilizing joints, and core must work significantly harder to keep you balanced and moving forward. Without proper preparation, a sudden transition to beach running can lead to early fatigue, calf cramps, or ankle strain.",
-      "Whether you are preparing to join the family-friendly 3K Fun Run, challenging your pace in the 5K Run, or taking on the ultimate test of grit in the 15K Endurance Run at the Udupipages Beach Run 2027, this comprehensive, expert-backed training guide will prepare your mind and body to dominate the shore on 10 January 2027!",
+      "Whether you are preparing to join the family-friendly 3K Fun Run, challenging your pace in the 5K Run, or taking on the ultimate test of grit in the 10K Endurance Run at the Udupipages Beach Run 2027, this comprehensive, expert-backed training guide will prepare your mind and body to dominate the shore on 10 January 2027!",
     ],
     sections: [
       {
@@ -96,7 +96,7 @@ export const blogArticles: BlogPost[] = [
         content: [
           "Phase 1: Foundation & Ankle Conditioning (Weeks 1–2)\nFocus on building basic aerobic endurance on road or grass surfaces while incorporating specific strengthening exercises for your feet, calves, and ankles.\n• Weekly Routine: 3 easy runs (3K to 5K on road or grass) + 2 strength sessions.\n• Key Focus: Strengthening the plantar fascia, posterior tibialis, and calf muscles.",
           "Phase 2: Sand Adaptation & Specificity (Weeks 3–5)\nIntroduce sand running gradually into your weekly schedule. Do not attempt your full target distance on deep sand right away.\n• Weekly Routine: 2 road/trail runs + 1 beach-specific workout (mixing wet sand and soft sand segments).\n• Key Workout: Sand Intervals — Run 3 minutes on firm wet sand at tempo pace, followed by 1 minute on soft dry sand, then 2 minutes walk/recover. Repeat 5 to 8 times.",
-          "Phase 3: Peak Distance & Endurance (Weeks 6–7)\nBuild specific stamina for your registered distance (3K, 5K, or 15K).\n• Weekly Routine: 1 long distance run (80% of race distance on beach terrain), 1 interval session, 1 recovery run, and 2 strength workouts.\n• Key Focus: Pacing strategy, hydration testing, and footing selection along coastal trails.",
+          "Phase 3: Peak Distance & Endurance (Weeks 6–7)\nBuild specific stamina for your registered distance (3K, 5K, or 10K).\n• Weekly Routine: 1 long distance run (80% of race distance on beach terrain), 1 interval session, 1 recovery run, and 2 strength workouts.\n• Key Focus: Pacing strategy, hydration testing, and footing selection along coastal trails.",
           "Phase 4: Taper & Race Readiness (Week 8)\nReduce training volume by 50% to allow your muscle fibers to repair fully while keeping your nervous system primed.\n• Weekly Routine: 2 short, crisp 2K - 3K easy runs + dynamic mobility work.\n• Key Focus: Carbo-loading, rest, hydration, and mental preparation for race day.",
         ],
         callout: {
@@ -128,7 +128,7 @@ export const blogArticles: BlogPost[] = [
         bulletPoints: [
           "Barefoot Running Pros: Enhances natural foot mechanics, strengthens intrinsic foot arch muscles, and avoids waterlogged, heavy shoes.",
           "Barefoot Running Cons: Higher risk of shell cuts, blistering from wet sand friction, and increased strain on the Achilles tendon if unconditioned. Best for: 3K Fun Run participants and experienced barefoot runners on firm, wet sand.",
-          "Shod Running (Lightweight Trail or Road Shoes): Protects feet from debris, offers heel-to-toe support, and shields skin from friction. (Note: Shoes can collect sand, becoming heavy if wet). Best for: 15K Endurance Run and 5K Run participants.",
+          "Shod Running (Lightweight Trail or Road Shoes): Protects feet from debris, offers heel-to-toe support, and shields skin from friction. (Note: Shoes can collect sand, becoming heavy if wet). Best for: 10K Endurance Run and 5K Run participants.",
           "Pro-Tip 1: Wear Technical Anti-Blister Socks (Coolmax or merino wool). Avoid 100% cotton socks, which retain moisture and cause friction blisters.",
           "Pro-Tip 2: Use Gaiters if Running Deep Sand — Lightweight running gaiters prevent sand from pouring into your shoes.",
           "Pro-Tip 3: Tighten Lacing — Ensure a snug midfoot lock to prevent your heel from slipping in deep sand.",
@@ -165,7 +165,7 @@ export const blogArticles: BlogPost[] = [
         question:
           "What are the official race categories for the Udupipages Beach Run 2027?",
         answer:
-          "There are three categories: 3K Fun Run (designed for kids, senior citizens, and families), 5K Run (ideal for casual runners and fitness enthusiasts), and 15K Endurance Run (designed for experienced long-distance and trail runners).",
+          "There are three categories: 3K Fun Run (designed for kids, senior citizens, and families), 5K Run (ideal for casual runners and fitness enthusiasts), and 10K Endurance Run (designed for experienced long-distance and trail runners).",
       },
       {
         question: "When and where will the event take place?",
@@ -250,7 +250,7 @@ export const blogArticles: BlogPost[] = [
         bulletPoints: [
           "3K Fun Run (Kids & Senior Citizens): Joyful, energetic, and community-focused. Designed for families walking together, children taking their first steps toward fitness, and senior citizens enjoying the ocean breeze without heavy competitive pressure.",
           "5K Run (Fitness Enthusiasts): Inspiring, motivating, and fast-paced. Ideal for regular joggers, gym members, and individuals looking to challenge their personal bests over a moderately demanding sand course.",
-          "15K Endurance Run (Ultimate Coastal Challenge): Gritty, rewarding, and exhilarating. Crafted for seasoned marathoners and fitness warriors seeking the ultimate test of stamina along Udupi’s rugged coastal corridor.",
+          "10K Endurance Run (Ultimate Coastal Challenge): Gritty, rewarding, and exhilarating. Crafted for seasoned marathoners and fitness warriors seeking the ultimate test of stamina along Udupi’s rugged coastal corridor.",
         ],
       },
       {
@@ -304,7 +304,7 @@ export const blogArticles: BlogPost[] = [
       {
         question: "How can I register for the event?",
         answer:
-          "You can easily secure your spot by visiting www.udupibeachrun.com. Choose your preferred category (3K, 5K, or 15K) and complete your registration.",
+          "You can easily secure your spot by visiting www.udupibeachrun.com. Choose your preferred category (3K, 5K, or 10K) and complete your registration.",
       },
       {
         question: "What should registered runners expect regarding race kits?",
@@ -334,13 +334,13 @@ export const blogArticles: BlogPost[] = [
     h1Title:
       "Why Udupi’s Coastline is Calling You: 5 Reasons to Register for the Udupipages Beach Run 2027",
     metaDescription:
-      "Discover why the Udupipages Beach Run 2027 on 10 January 2027 is Udupi's most exciting coastal event. Explore 5 compelling reasons to register for the 3K, 5K, or 15K run at Malpe and Padukere!",
+      "Discover why the Udupipages Beach Run 2027 on 10 January 2027 is Udupi's most exciting coastal event. Explore 5 compelling reasons to register for the 3K, 5K, or 10K run at Malpe and Padukere!",
     category: "COMMUNITY & EVENT",
     date: "OCT 24, 2027",
     readTime: "8 MIN READ",
     image: "/images/hero_section/udupipages-Beach-Run3.jpg.jpeg",
     excerpt:
-      "Explore 5 compelling reasons to register: pristine coastal sunrises, joint-friendly sand conditioning, inclusive 3K/5K/15K tiers, and direct marine conservation funding.",
+      "Explore 5 compelling reasons to register: pristine coastal sunrises, joint-friendly sand conditioning, inclusive 3K/5K/10K tiers, and direct marine conservation funding.",
     author: "Udupipages Editorial Secretariat",
     authorRole: "Events & Sports Tourism Division",
     featured: false,
@@ -380,7 +380,7 @@ export const blogArticles: BlogPost[] = [
         bulletPoints: [
           "🏃 3K Fun Run (Kids and Senior Citizens): Joyful, relaxed, and community-centric. Tailored for families walking hand in hand, young children experiencing their first major sporting event, and seniors enjoying sea air without competitive stress.",
           "🏃‍♂️ 5K Run (Regular Fitness Enthusiasts): Energetic, motivating, and moderately challenging. Perfect for joggers, gym-goers, and corporate groups looking to test cardiovascular stamina over a scenic sand course.",
-          "🏃‍♀️ 15K Endurance Run (The Ultimate Coastal Challenge): Gritty, exhilarating, and deeply rewarding. Tailored for seasoned marathoners and serious endurance runners seeking the ultimate badge of coastal running honor.",
+          "🏃‍♀️ 10K Endurance Run (The Ultimate Coastal Challenge): Gritty, exhilarating, and deeply rewarding. Tailored for seasoned marathoners and serious endurance runners seeking the ultimate badge of coastal running honor.",
         ],
       },
       {
@@ -421,7 +421,7 @@ export const blogArticles: BlogPost[] = [
         subtitle: "Essential Event Snapshot & Step-by-Step Instructions",
         content: [
           "1. Visit the Official Portal: Head over to www.udupibeachrun.com.",
-          "2. Choose Your Category: Select between the 3K Fun Run, 5K Run, or 15K Endurance Run depending on your fitness goals.",
+          "2. Choose Your Category: Select between the 3K Fun Run, 5K Run, or 10K Endurance Run depending on your fitness goals.",
           "3. Complete Registration: Fill in your details and secure your registration slot.",
           "4. Watch Your Inbox: Detailed information regarding race kit pickup, bib collection points, and timing chip guidelines will be sent directly to your registered email address.",
         ],
@@ -500,9 +500,9 @@ export const blogArticles: BlogPost[] = [
     ],
     faqs: [
       {
-        question: "Are there cut-off times for the 15K route?",
+        question: "Are there cut-off times for the 10K route?",
         answer:
-          "Yes, the 15K course has a generous 3-hour cut-off window to ensure all participants finish safely with complete medical support.",
+          "Yes, the 10K course has a generous 3-hour cut-off window to ensure all participants finish safely with complete medical support.",
       },
     ],
     conclusion: {

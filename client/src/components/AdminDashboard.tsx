@@ -385,7 +385,6 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
     { id: "3k_fun", name: "3K Fun Run", price: 399 },
     { id: "5k", name: "5K Run", price: 599 },
     { id: "10k", name: "10K Run", price: 799 },
-    { id: "15k", name: "15K Run", price: 999 },
   ];
 
   const handleOpenEdit = (reg: RegistrationRecord) => {
@@ -1173,7 +1172,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         ["ALL", "All Categories"],
                         ["3k_fun", "3K Fun Run"],
                         ["5k", "5K Run"],
-                        ["15k", "15K Run"],
+                        ["10k", "10K Run"],
                       ],
                     },
                   ].map(({ label, value, onChange, options }) => (

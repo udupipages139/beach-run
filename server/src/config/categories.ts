@@ -14,7 +14,7 @@ export interface CategoryConfig {
  * 
  * ⚠️ DEVELOPER NOTE / UPDATE BEFORE LAUNCH:
  * The PDF event specification lists 1K/3K as Kids & Senior Citizen Fun Runs (Free),
- * and 5K, 10K, 15K as competitive runs.
+ * and 5K, 10K as competitive runs.
  * Default prices below (₹499, ₹799, ₹999) are TBD placeholders as requested.
  * Update priceINR values prior to pointing Razorpay at live production keys.
  */
@@ -39,14 +39,14 @@ export const CATEGORIES: Record<string, CategoryConfig> = {
     eligibility: "Age 12 and above",
     flagOffTime: "6:30 AM"
   },
-  "15k": {
-    id: "15k",
-    name: "15K Run",
-    distance: "15 Kilometers",
-    priceINR: 999,
+  "10k": {
+    id: "10k",
+    name: "10K Run",
+    distance: "10 Kilometers",
+    priceINR: 799,
     isFree: false,
-    description: "Padukere Ground ➔ Kapu Light House (15K). Full coastal course challenge.",
-    eligibility: "Age 18 and above",
+    description: "Padukere Beach ➔ Full coastal challenge (10K).",
+    eligibility: "Age 15 and above",
     flagOffTime: "5:30 AM"
   }
 };

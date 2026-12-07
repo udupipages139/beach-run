@@ -92,7 +92,7 @@ Visit **`http://localhost:5173`** in your browser.
 1. **Test Mode (Development):**
    - Use test keys generated in your [Razorpay Dashboard](https://dashboard.razorpay.com/) beginning with `rzp_test_...`.
    - Free categories (3K Fun Run) bypass Razorpay completely.
-   - Paid categories (5K, 10K, 15K) trigger Razorpay Checkout popup using test card / UPI details.
+   - Paid categories (3K, 5K, 10K) trigger Razorpay Checkout popup using test card / UPI details.
 2. **Live Mode (Production):**
    - Update `RAZORPAY_KEY_ID` to `rzp_live_...` and set `RAZORPAY_KEY_SECRET` in `/server/.env`.
    - Update `VITE_RAZORPAY_KEY_ID` in `/client/.env`.
@@ -168,19 +168,18 @@ CREATE TABLE public.registrations (
 ## 🎟️ Payments, Tickets & Gate Check-In
 
 ### 1. Payment & Registration Flow
-1. **Runner Registration**: User selects race category (3K ₹399, 5K ₹599, 10K ₹799, 15K ₹999) and enters details.
+1. **Runner Registration**: User selects race category (3K ₹399, 5K ₹599, 10K ₹799) and enters details.
    - Age validation is strictly enforced both client and server-side:
      - 3K: All ages
      - 5K: Minimum age 12
-     - 10K: Minimum age 16
-     - 15K: Minimum age 18
+     - 10K: Minimum age 15
 2. **Razorpay Order Creation**: `POST /api/registrations` creates a pending registration and opens Razorpay Checkout.
 3. **Payment Verification & Webhook**:
    - Client calls `POST /api/payments/verify` with HMAC-SHA256 signature verification.
    - Webhook `POST /api/webhooks/razorpay` captures `payment.captured` & `order.paid` events idempotently.
 4. **Ticket Finalization (`finalizeTicket`)**:
    - Generates a crypto-random 256-bit QR token (`BR26.<token>`) without exposing raw PII.
-   - Auto-assigns category-specific Bib numbers (3K: 1000+, 5K: 2000+, 10K: 3000+, 15K: 4000+).
+   - Auto-assigns category-specific Bib numbers (3K: 1000+, 5K: 2000+, 10K: 3000+).
    - Generates high-res QR code PNG buffer.
    - Sends responsive HTML confirmation email via Nodemailer with inline CID attachment and reporting instructions.
 

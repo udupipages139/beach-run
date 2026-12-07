@@ -61,7 +61,13 @@ const inMemoryRegistrations = new Map<string, RegistrationRecord>();
 const inMemoryBibCounters: Record<string, number> = {
   "3k_fun": 1002,
   "5k": 2003,
-  "15k": 4002,
+  "10k": 3004,
+};
+// First bib per category, used when the bib_counters table has no row yet
+const DEFAULT_BIB_START: Record<string, number> = {
+  "3k_fun": 1001,
+  "5k": 2001,
+  "10k": 3001,
 };
 const inMemoryWebhookEvents = new Set<string>();
 
@@ -237,7 +243,7 @@ const initialDemoRegistrations: RegistrationRecord[] = [
     tshirtSize: "S",
     emergencyContactName: "Raju Shetty",
     emergencyContactPhone: "9845021235",
-    experience: "Half Marathon (21K) / 15K Completed",
+    experience: "Half Marathon (21K) / 10K Completed",
     paymentStatus: "PAID",
     amountINR: 799,
     razorpayOrderId: "order_demo_3001",
@@ -260,31 +266,31 @@ const initialDemoRegistrations: RegistrationRecord[] = [
   },
   {
     id: "demo-reg-5",
-    registrationNumber: "UBR2026-4001",
+    registrationNumber: "UBR2026-3003",
     fullName: "Arjun Kamath",
     email: "arjun.kamath@example.com",
     phone: "9980012345",
     age: 35,
-    categoryId: "15k",
-    categoryName: "15K Run",
+    categoryId: "10k",
+    categoryName: "10K Run",
     tshirtSize: "L",
     emergencyContactName: "Deepa Kamath",
     emergencyContactPhone: "9980012346",
     experience: "Full Marathon / Experienced Runner",
     paymentStatus: "PAID",
-    amountINR: 999,
-    razorpayOrderId: "order_demo_4001",
-    razorpayPaymentId: "pay_demo_4001",
-    transactionId: "pay_demo_4001",
+    amountINR: 799,
+    razorpayOrderId: "order_demo_3003",
+    razorpayPaymentId: "pay_demo_3003",
+    transactionId: "pay_demo_3003",
     paymentScreenshotUrl: createSampleUpiProof(
       "Arjun Kamath",
-      999,
+      799,
       "432901928355",
-      "15K Run"
+      "10K Run"
     ),
-    ticketId: "ticket-demo-4001",
-    qrToken: "demo_arjun_15k_4001_qr_token_beachrun2026",
-    bibNumber: 4001,
+    ticketId: "ticket-demo-3003",
+    qrToken: "demo_arjun_10k_3003_qr_token_beachrun2026",
+    bibNumber: 3003,
     emailSent: true,
     emailAttempts: 1,
     checkedIn: false,
@@ -397,6 +403,16 @@ async function assignBibNumber(categoryId: string): Promise<number> {
           .eq("next_bib", bib); // optimistic lock
         return bib;
       }
+
+      // No counter row yet (e.g. a newly added category): create it so bibs
+      // stay in the category's range instead of falling back to in-memory.
+      const start = DEFAULT_BIB_START[categoryId];
+      if (!data && start) {
+        const { error: insertError } = await supabase
+          .from("bib_counters")
+          .insert({ category_id: categoryId, next_bib: start + 1 });
+        if (!insertError) return start;
+      }
     } catch (e) {
       console.warn(
         "[RegistrationService] Bib counter Supabase error, using in-memory"
@@ -453,7 +469,7 @@ function createTransporter() {
 const categoryFlagTimes: Record<string, string> = {
   "3k_fun": "7:00 AM",
   "5k": "6:30 AM",
-  "15k": "5:30 AM",
+  "10k": "5:30 AM",
 };
 
 async function sendTicketEmail(

@@ -66,7 +66,7 @@ interface CheckInResponse {
 const FLAG_TIMES: Record<string, string> = {
   "3k_fun": "7:00 AM",
   "5k": "6:30 AM",
-  "15k": "5:30 AM",
+  "10k": "5:30 AM",
 };
 
 // ─── Sound feedback (Web Audio API) ───────────────────────────────────────────

@@ -8,7 +8,7 @@
  * 4. Atomic check-in (second scan rejected as DUPLICATE, concurrent scans result in exactly 1 SUCCESS)
  * 5. Lookup by each ID type (qrToken, BR26.qrToken, ticketId, razorpayPaymentId, transactionId, registrationNumber, razorpayOrderId)
  * 6. Unpaid ticket rejected (PENDING registrations return UNPAID and cannot check in)
- * 7. Age eligibility per category (3K all ages, 5K >= 12, 10K >= 16, 15K >= 18)
+ * 7. Age eligibility per category (3K all ages, 5K >= 12, 10K >= 15)
  */
 
 import crypto from 'crypto';
@@ -59,7 +59,7 @@ async function runTestSuite() {
   // ─────────────────────────────────────────────────────────────────────────────
   console.log('\n--- Test Suite 2: Age Eligibility Validation ---');
   {
-    const ageRules: Record<string, number> = { '5k': 12, '15k': 18 };
+    const ageRules: Record<string, number> = { '5k': 12, '10k': 15 };
 
     const checkEligibility = (categoryId: string, age: number): boolean => {
       const minAge = ageRules[categoryId];
@@ -76,10 +76,10 @@ async function runTestSuite() {
     assert(checkEligibility('5k', 12), '5K accepts age 12 (exact boundary)');
     assert(checkEligibility('5k', 25), '5K accepts age 25');
 
-    // 15K: minimum 18
-    assert(!checkEligibility('15k', 17), '15K rejects age 17 (minimum is 18)');
-    assert(checkEligibility('15k', 18), '15K accepts age 18 (exact boundary)');
-    assert(checkEligibility('15k', 40), '15K accepts age 40');
+    // 10K: minimum 15
+    assert(!checkEligibility('10k', 14), '10K rejects age 14 (minimum is 15)');
+    assert(checkEligibility('10k', 15), '10K accepts age 15 (exact boundary)');
+    assert(checkEligibility('10k', 40), '10K accepts age 40');
   }
 
   // ─────────────────────────────────────────────────────────────────────────────
@@ -93,12 +93,12 @@ async function runTestSuite() {
       email: 'sunil.g@example.com',
       phone: '9845012345',
       age: 32,
-      categoryId: '15k',
-      categoryName: '15K Run',
+      categoryId: '10k',
+      categoryName: '10K Run',
       tshirtSize: 'L',
       emergencyContactName: 'Marshneill Gavaskar',
       emergencyContactPhone: '9845012346',
-      amountINR: 999,
+      amountINR: 799,
       razorpayOrderId: orderId
     });
 
@@ -196,12 +196,12 @@ async function runTestSuite() {
       email: 'rahul.d@example.com',
       phone: '9845099887',
       age: 48,
-      categoryId: '15k',
-      categoryName: '15K Run',
+      categoryId: '10k',
+      categoryName: '10K Run',
       tshirtSize: 'XL',
       emergencyContactName: 'Vijeta Dravid',
       emergencyContactPhone: '9845099888',
-      amountINR: 999,
+      amountINR: 799,
       razorpayOrderId: orderId
     });
 
