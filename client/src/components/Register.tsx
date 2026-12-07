@@ -33,8 +33,7 @@ const categories: Category[] = [
     distance: "3 Kilometers",
     priceINR: 399,
     isFree: false,
-    description:
-      "Padukere Beach",
+    description: "Padukere Beach",
     eligibility: "All Ages",
     flagOffTime: "7:00 AM",
   },
@@ -44,16 +43,15 @@ const categories: Category[] = [
     distance: "5 Kilometers",
     priceINR: 599,
     isFree: false,
-    description:
-      "Padukere Beach ➔ Scenic beach run for fitness enthusiasts.",
+    description: "Padukere Beach ➔ Scenic beach run for fitness enthusiasts.",
     eligibility: "Age 12+",
     flagOffTime: "6:30 AM",
   },
   {
-    id: "15k",
-    name: "15K RUN",
-    distance: "15 Kilometers",
-    priceINR: 999,
+    id: "10k",
+    name: "10K RUN",
+    distance: "10 Kilometers",
+    priceINR: 799,
     isFree: false,
     description: "Padukere Beach ➔ Full coastal challenge.",
     eligibility: "Age 15+",
@@ -389,7 +387,7 @@ export const Register: React.FC = () => {
   const flagTimes: Record<string, string> = {
     "3k_fun": "7:00 AM",
     "5k": "6:30 AM",
-    "15k": "5:30 AM",
+    "10k": "5:30 AM",
   };
 
   return (
@@ -637,7 +635,7 @@ export const Register: React.FC = () => {
                   >
                     <option>First Time Runner (Beginner)</option>
                     <option>5K Run Completed Before</option>
-                    <option>Half Marathon (21K) / 15K Completed</option>
+                    <option>Half Marathon (21K) / 10K Completed</option>
                     <option>Full Marathon / Experienced Runner</option>
                   </select>
                 </div>

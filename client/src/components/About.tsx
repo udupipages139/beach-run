@@ -72,7 +72,7 @@ export const About: React.FC = () => {
               <div className="border border-slate-200 bg-slate-50 p-3.5 sm:p-4 shadow-sm">
                 <Footprints className="w-5 h-5 sm:w-6 sm:h-6 text-[#FF7A30] mb-1.5 sm:mb-2" />
                 <span className="block font-thunder text-base sm:text-lg font-bold text-[#0A0A0A]">
-                  15K ROUTE
+                  10K ROUTE
                 </span>
                 <span className="text-xs text-slate-600">
                   Coastal dune trail

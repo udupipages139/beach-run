@@ -19,9 +19,9 @@ async function runEndToEndVerification() {
 
   const testEmail = "udupibeachrun@gmail.com";
   const testPhone = "9876543210";
-  const categoryId = "15k";
-  const categoryName = "15K Run";
-  const amountINR = 999;
+  const categoryId = "10k";
+  const categoryName = "10K Run";
+  const amountINR = 799;
 
   // ──────────────────────────────────────────────────────────────────────────
   // STEP 1: REGISTRATION TEST
@@ -47,7 +47,7 @@ async function runEndToEndVerification() {
     tshirtSize: "L",
     emergencyContactName: "Emergency Contact",
     emergencyContactPhone: "9123456780",
-    experience: "15K Completed Before",
+    experience: "10K Completed Before",
     amountINR,
     razorpayOrderId: simulatedOrderId,
   });

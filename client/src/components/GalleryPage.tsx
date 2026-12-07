@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import {
   Camera,
   Eye,
@@ -7,8 +7,8 @@ import {
   ArrowLeft,
   MapPin,
   Search,
-  Filter
-} from 'lucide-react';
+  Filter,
+} from "lucide-react";
 
 export interface GalleryPhoto {
   id: number;
@@ -24,84 +24,84 @@ export interface GalleryPhoto {
 export const fullGalleryPhotos: GalleryPhoto[] = [
   {
     id: 1,
-    title: 'COASTAL SHORELINE MARATHON',
-    alt: 'Documentary action photograph of coastal trail runners conquering the tide line at sunrise.',
-    category: '15K MARATHON',
-    src: '/images/gallery/will-saunders.jpg',
-    camera: 'Sony α7R V • 24-70mm f/2.8',
-    location: 'Padukere Beach (13.3142° N, 74.7082° E)',
-    iso: 'ISO 200, 1/1250s, f/4.0'
+    title: "COASTAL SHORELINE MARATHON",
+    alt: "Documentary action photograph of coastal trail runners conquering the tide line at sunrise.",
+    category: "10K MARATHON",
+    src: "/images/gallery/will-saunders.jpg",
+    camera: "Sony α7R V • 24-70mm f/2.8",
+    location: "Padukere Beach (13.3142° N, 74.7082° E)",
+    iso: "ISO 200, 1/1250s, f/4.0",
   },
   {
     id: 2,
-    title: 'UDUPI COASTAL CORRIDOR VISTA',
-    alt: 'Panoramic golden coastline where fresh river estuaries merge with the Arabian Sea in Udupi.',
-    category: 'AERIAL DRONE',
-    src: '/images/gallery/ashish-thanthry-Y8G0AHhbr1A-unsplash.jpg',
-    camera: 'DJI Mavic 3 Cine • Hasselblad 24mm',
-    location: 'Kapu Coastline (13.2241° N, 74.7431° E)',
-    iso: 'ISO 100, 1/800s, f/2.8'
+    title: "UDUPI COASTAL CORRIDOR VISTA",
+    alt: "Panoramic golden coastline where fresh river estuaries merge with the Arabian Sea in Udupi.",
+    category: "AERIAL DRONE",
+    src: "/images/gallery/ashish-thanthry-Y8G0AHhbr1A-unsplash.jpg",
+    camera: "DJI Mavic 3 Cine • Hasselblad 24mm",
+    location: "Kapu Coastline (13.2241° N, 74.7431° E)",
+    iso: "ISO 100, 1/800s, f/2.8",
   },
   {
     id: 3,
-    title: 'ATMOSPHERIC SEA RIDGE',
-    alt: 'Early morning sea breeze along the dune sand trail near Padukere Ground.',
-    category: 'COASTAL ECOLOGY',
-    src: '/images/gallery/hemendra-ahuja-tILxrAivG-U-unsplash.jpg',
-    camera: 'Canon EOS R5 • RF 50mm f/1.2',
-    location: 'Padukere Dune Track',
-    iso: 'ISO 400, 1/2000s, f/2.0'
+    title: "ATMOSPHERIC SEA RIDGE",
+    alt: "Early morning sea breeze along the dune sand trail near Padukere Ground.",
+    category: "COASTAL ECOLOGY",
+    src: "/images/gallery/hemendra-ahuja-tILxrAivG-U-unsplash.jpg",
+    camera: "Canon EOS R5 • RF 50mm f/1.2",
+    location: "Padukere Dune Track",
+    iso: "ISO 400, 1/2000s, f/2.0",
   },
   {
     id: 4,
-    title: 'PALM-FRINGED ESTUARY PATH',
-    alt: 'Scenic tropical palm tree corridor running alongside Udupi coastline.',
-    category: 'AERIAL DRONE',
-    src: '/images/gallery/kushal-pradhan-M5NULfQW7no-unsplash.jpg',
-    camera: 'DJI Air 3 • 70mm Telephoto',
-    location: 'Mattu Estuary Ridge',
-    iso: 'ISO 100, 1/1000s, f/2.8'
+    title: "PALM-FRINGED ESTUARY PATH",
+    alt: "Scenic tropical palm tree corridor running alongside Udupi coastline.",
+    category: "AERIAL DRONE",
+    src: "/images/gallery/kushal-pradhan-M5NULfQW7no-unsplash.jpg",
+    camera: "DJI Air 3 • 70mm Telephoto",
+    location: "Mattu Estuary Ridge",
+    iso: "ISO 100, 1/1000s, f/2.8",
   },
   {
     id: 5,
-    title: 'SUNSET SHORELINE SPRINT',
-    alt: 'Vibrant sunset colors reflecting over coastal waters as runners push forward.',
-    category: '15K MARATHON',
-    src: '/images/gallery/sonaal-bangera-ZRT81xV1Ln0-unsplash.jpg',
-    camera: 'Nikon Z9 • 70-200mm f/2.8',
-    location: 'Kapu Lighthouse Shore',
-    iso: 'ISO 800, 1/640s, f/2.8'
+    title: "SUNSET SHORELINE SPRINT",
+    alt: "Vibrant sunset colors reflecting over coastal waters as runners push forward.",
+    category: "10K MARATHON",
+    src: "/images/gallery/sonaal-bangera-ZRT81xV1Ln0-unsplash.jpg",
+    camera: "Nikon Z9 • 70-200mm f/2.8",
+    location: "Kapu Lighthouse Shore",
+    iso: "ISO 800, 1/640s, f/2.8",
   },
   {
     id: 6,
-    title: 'COASTAL MOVEMENT IMPACT',
-    alt: 'Official Udupipages Beach Run coastal marathon athletic banner artwork.',
-    category: 'EVENT IMPACT',
-    src: '/images/gallery/coastal-runner-bg.png',
-    camera: 'Digital Media Master Render',
-    location: 'Padukere Flag-off Arena',
-    iso: 'Native RGB Studio Color'
+    title: "COASTAL MOVEMENT IMPACT",
+    alt: "Official Udupipages Beach Run coastal marathon athletic banner artwork.",
+    category: "EVENT IMPACT",
+    src: "/images/gallery/coastal-runner-bg.png",
+    camera: "Digital Media Master Render",
+    location: "Padukere Flag-off Arena",
+    iso: "Native RGB Studio Color",
   },
   {
     id: 7,
-    title: 'PADDLING THE TIDE LINE',
-    alt: 'Athletes pacing alongside breaking waves on firm wet shoreline sand.',
-    category: '15K MARATHON',
-    src: '/images/hero_section/udupipages-Beach-Run5.jpg.jpeg',
-    camera: 'Fujifilm X-T5 • XF 16-55mm f/2.8',
-    location: 'Padukere 3K Turnaround',
-    iso: 'ISO 320, 1/1600s, f/4.0'
+    title: "PADDLING THE TIDE LINE",
+    alt: "Athletes pacing alongside breaking waves on firm wet shoreline sand.",
+    category: "10K MARATHON",
+    src: "/images/hero_section/udupipages-Beach-Run5.jpg.jpeg",
+    camera: "Fujifilm X-T5 • XF 16-55mm f/2.8",
+    location: "Padukere 3K Turnaround",
+    iso: "ISO 320, 1/1600s, f/4.0",
   },
   {
     id: 8,
-    title: 'THE HISTORIC 1901 LIGHTHOUSE',
-    alt: 'Granite boulders and historic light house standing tall above coastal waves.',
-    category: 'COASTAL ECOLOGY',
-    src: '/images/hero_section/udupipages-Beach-Run2.jpg.jpeg',
-    camera: 'Sony α1 • 14mm Ultra-Wide',
-    location: 'Kapu Light House Summit',
-    iso: 'ISO 100, 1/2500s, f/5.6'
-  }
+    title: "THE HISTORIC 1901 LIGHTHOUSE",
+    alt: "Granite boulders and historic light house standing tall above coastal waves.",
+    category: "COASTAL ECOLOGY",
+    src: "/images/hero_section/udupipages-Beach-Run2.jpg.jpeg",
+    camera: "Sony α1 • 14mm Ultra-Wide",
+    location: "Kapu Light House Summit",
+    iso: "ISO 100, 1/2500s, f/5.6",
+  },
 ];
 
 interface GalleryPageProps {
@@ -109,14 +109,21 @@ interface GalleryPageProps {
 }
 
 export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
-  const [selectedCategory, setSelectedCategory] = useState('ALL');
+  const [selectedCategory, setSelectedCategory] = useState("ALL");
   const [selectedPhoto, setSelectedPhoto] = useState<GalleryPhoto | null>(null);
-  const [searchQuery, setSearchQuery] = useState('');
+  const [searchQuery, setSearchQuery] = useState("");
 
-  const categories = ['ALL', '15K MARATHON', 'AERIAL DRONE', 'COASTAL ECOLOGY', 'EVENT IMPACT'];
+  const categories = [
+    "ALL",
+    "10K MARATHON",
+    "AERIAL DRONE",
+    "COASTAL ECOLOGY",
+    "EVENT IMPACT",
+  ];
 
   const filteredPhotos = fullGalleryPhotos.filter((p) => {
-    const matchesCat = selectedCategory === 'ALL' || p.category === selectedCategory;
+    const matchesCat =
+      selectedCategory === "ALL" || p.category === selectedCategory;
     const matchesSearch =
       p.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
       p.alt.toLowerCase().includes(searchQuery.toLowerCase());
@@ -125,17 +132,17 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
 
   return (
     <div className="min-h-screen bg-white text-[#0A0A0A] font-sans pb-24 pt-20">
-      
       {/* Top Header Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-
         {/* Page Hero Header */}
         <div className="mb-10 text-center sm:text-left space-y-3 border-b border-slate-200 pb-8">
           <h1 className="font-thunder text-4xl sm:text-6xl md:text-7xl font-extrabold text-[#0A0A0A] uppercase tracking-wide">
-            COASTAL RUNNING <span className="text-gradient-orange">PHOTO & MEDIA GALLERY</span>
+            COASTAL RUNNING{" "}
+            <span className="text-gradient-orange">PHOTO & MEDIA GALLERY</span>
           </h1>
           <p className="text-sm sm:text-base text-slate-700 font-normal max-w-3xl leading-relaxed">
-            Atmospheric documentary photography capturing the athletic grit, tide lines, sand dunes, and natural beauty of Udupi’s coast.
+            Atmospheric documentary photography capturing the athletic grit,
+            tide lines, sand dunes, and natural beauty of Udupi’s coast.
           </p>
         </div>
 
@@ -152,7 +159,7 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
             />
             {searchQuery && (
               <button
-                onClick={() => setSearchQuery('')}
+                onClick={() => setSearchQuery("")}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-black"
               >
                 <X className="w-4 h-4" />
@@ -170,8 +177,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-3 py-1.5 text-xs font-bold uppercase tracking-wider transition-all border ${
                     active
-                      ? 'bg-[#FF7A30] text-white border-[#FF7A30] shadow-xs'
-                      : 'bg-white text-slate-700 border-slate-300 hover:border-[#FF7A30] hover:text-[#FF7A30]'
+                      ? "bg-[#FF7A30] text-white border-[#FF7A30] shadow-xs"
+                      : "bg-white text-slate-700 border-slate-300 hover:border-[#FF7A30] hover:text-[#FF7A30]"
                   }`}
                 >
                   {cat}
@@ -243,7 +250,6 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
             />
           </div>
         </div>
-
       </div>
 
       {/* Lightbox Modal */}
@@ -278,7 +284,9 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
                   )}
                 </div>
 
-                <h3 className="font-thunder text-3xl font-extrabold text-[#0A0A0A]">{selectedPhoto.title}</h3>
+                <h3 className="font-thunder text-3xl font-extrabold text-[#0A0A0A]">
+                  {selectedPhoto.title}
+                </h3>
                 <p className="text-xs sm:text-sm text-slate-700 font-normal leading-relaxed">
                   {selectedPhoto.alt}
                 </p>
@@ -296,7 +304,6 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onBackToHome }) => {
           </div>
         )}
       </AnimatePresence>
-
     </div>
   );
 };
